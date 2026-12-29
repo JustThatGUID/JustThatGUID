@@ -1,4 +1,4 @@
-## Hi there 👋
+Not that guy, just that GUID. Are you ready for a wild ride?
 
 <!--
 **JustThatGUID/JustThatGUID** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
